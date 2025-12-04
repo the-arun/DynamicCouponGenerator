@@ -1,0 +1,641 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="40" passed="29" failed="11" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-01T17:48:59 IST" name="Surefire suite" finished-at="2025-12-01T17:49:02 IST" duration-ms="3129">
+    <groups>
+    </groups>
+    <test started-at="2025-12-01T17:48:59 IST" name="Surefire test" finished-at="2025-12-01T17:49:02 IST" duration-ms="3129">
+      <class name="com.example.demo.AllTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:48:59 IST" name="setup" finished-at="2025-12-01T17:49:02 IST" duration-ms="2693" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSrcMainJavaFolderExists()[pri:1, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testSrcMainJavaFolderExists" description="Test Case 1: Check if src/main/java folder exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSrcMainJavaFolderExists -->
+        <test-method signature="testSrcMainResourcesFolderExists()[pri:2, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testSrcMainResourcesFolderExists" description="Test Case 2: Check if src/main/resources folder exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSrcMainResourcesFolderExists -->
+        <test-method signature="testSrcTestJavaFolderExists()[pri:3, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testSrcTestJavaFolderExists" description="Test Case 3: Check if src/test/java folder exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSrcTestJavaFolderExists -->
+        <test-method signature="testModelPackageFolderExists()[pri:4, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testModelPackageFolderExists" description="Test Case 4: Check if model package folder exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testModelPackageFolderExists -->
+        <test-method signature="testControllerPackageFolderExists()[pri:5, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testControllerPackageFolderExists" description="Test Case 5: Check if controller package folder exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testControllerPackageFolderExists -->
+        <test-method signature="testServicePackageFolderExists()[pri:6, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testServicePackageFolderExists" description="Test Case 6: Check if service package folder exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testServicePackageFolderExists -->
+        <test-method signature="testRepositoryPackageFolderExists()[pri:7, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testRepositoryPackageFolderExists" description="Test Case 7: Check if repository package folder exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRepositoryPackageFolderExists -->
+        <test-method signature="testConfigPackageFolderExists()[pri:8, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testConfigPackageFolderExists" description="Test Case 8: Check if config package folder exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testConfigPackageFolderExists -->
+        <test-method signature="testUtilPackageFolderExists()[pri:9, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testUtilPackageFolderExists" description="Test Case 9: Check if util package folder exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUtilPackageFolderExists -->
+        <test-method signature="testDtoPackageFolderExists()[pri:10, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testDtoPackageFolderExists" description="Test Case 10: Check if dto package folder exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDtoPackageFolderExists -->
+        <test-method signature="testPomXmlFileExists()[pri:11, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testPomXmlFileExists" description="Test Case 11: Check if pom.xml file exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPomXmlFileExists -->
+        <test-method signature="testApplicationPropertiesFileExists()[pri:12, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testApplicationPropertiesFileExists" description="Test Case 12: Check if application.properties file exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testApplicationPropertiesFileExists -->
+        <test-method signature="testUserJavaFileExists()[pri:13, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testUserJavaFileExists" description="Test Case 13: Check if User.java file exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserJavaFileExists -->
+        <test-method signature="testCouponRuleJavaFileExists()[pri:14, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testCouponRuleJavaFileExists" description="Test Case 14: Check if CouponRule.java file exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCouponRuleJavaFileExists -->
+        <test-method signature="testCouponJavaFileExists()[pri:15, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testCouponJavaFileExists" description="Test Case 15: Check if Coupon.java file exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCouponJavaFileExists -->
+        <test-method signature="testAuthControllerJavaFileExists()[pri:16, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testAuthControllerJavaFileExists" description="Test Case 16: Check if AuthController.java file exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAuthControllerJavaFileExists -->
+        <test-method signature="testCouponControllerJavaFileExists()[pri:17, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testCouponControllerJavaFileExists" description="Test Case 17: Check if CouponController.java file exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCouponControllerJavaFileExists -->
+        <test-method signature="testCouponRuleControllerJavaFileExists()[pri:18, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testCouponRuleControllerJavaFileExists" description="Test Case 18: Check if CouponRuleController.java file exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCouponRuleControllerJavaFileExists -->
+        <test-method signature="testJwtUtilJavaFileExists()[pri:19, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testJwtUtilJavaFileExists" description="Test Case 19: Check if JwtUtil.java file exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testJwtUtilJavaFileExists -->
+        <test-method signature="testMainApplicationJavaFileExists()[pri:20, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testMainApplicationJavaFileExists" description="Test Case 20: Check if DynamicCouponGeneratorApplication.java file exists" finished-at="2025-12-01T17:49:02 IST" duration-ms="8" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[DynamicCouponGeneratorApplication.java file should exist expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: DynamicCouponGeneratorApplication.java file should exist expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.example.demo.AllTests.testMainApplicationJavaFileExists(AllTests.java:181)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMainApplicationJavaFileExists -->
+        <test-method signature="testRegisterEndpointUrl()[pri:21, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testRegisterEndpointUrl" description="Test Case 21: Verify register endpoint URL" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterEndpointUrl -->
+        <test-method signature="testLoginEndpointUrl()[pri:22, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testLoginEndpointUrl" description="Test Case 22: Verify login endpoint URL" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginEndpointUrl -->
+        <test-method signature="testListRulesEndpointUrl()[pri:23, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testListRulesEndpointUrl" description="Test Case 23: Verify list rules endpoint URL" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testListRulesEndpointUrl -->
+        <test-method signature="testAddRuleEndpointUrl()[pri:24, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testAddRuleEndpointUrl" description="Test Case 24: Verify add rule endpoint URL" finished-at="2025-12-01T17:49:02 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddRuleEndpointUrl -->
+        <test-method signature="testDeleteRuleEndpointUrl()[pri:25, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testDeleteRuleEndpointUrl" description="Test Case 25: Verify delete rule endpoint URL pattern" finished-at="2025-12-01T17:49:02 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteRuleEndpointUrl -->
+        <test-method signature="testGenerateCouponEndpointUrl()[pri:26, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testGenerateCouponEndpointUrl" description="Test Case 26: Verify generate coupon endpoint URL pattern" finished-at="2025-12-01T17:49:02 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGenerateCouponEndpointUrl -->
+        <test-method signature="testGetUserCouponsEndpointUrl()[pri:27, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testGetUserCouponsEndpointUrl" description="Test Case 27: Verify get user coupons endpoint URL" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserCouponsEndpointUrl -->
+        <test-method signature="testUseCouponEndpointUrl()[pri:28, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testUseCouponEndpointUrl" description="Test Case 28: Verify use coupon endpoint URL pattern" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUseCouponEndpointUrl -->
+        <test-method signature="testRegisterEndpointStatusCode()[pri:29, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testRegisterEndpointStatusCode" description="Test Case 29: Verify register endpoint returns 200 OK" finished-at="2025-12-01T17:49:02 IST" duration-ms="20" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Server might not be running. Status code test failed: Connection refused: connect]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+at org.testng.Assert.fail(Assert.java:111)
+at com.example.demo.AllTests.testRegisterEndpointStatusCode(AllTests.java:255)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterEndpointStatusCode -->
+        <test-method signature="testLoginEndpointStatusCode()[pri:30, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testLoginEndpointStatusCode" description="Test Case 30: Verify login endpoint returns 200 OK" finished-at="2025-12-01T17:49:02 IST" duration-ms="62" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Server might not be running. Status code test failed: Connection refused: connect]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+at org.testng.Assert.fail(Assert.java:111)
+at com.example.demo.AllTests.testLoginEndpointStatusCode(AllTests.java:278)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginEndpointStatusCode -->
+        <test-method signature="testProtectedEndpointWithoutToken()[pri:31, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testProtectedEndpointWithoutToken" description="Test Case 31: Verify protected endpoint returns 403 without token" finished-at="2025-12-01T17:49:02 IST" duration-ms="45" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Server might not be running. Status code test failed: Connection refused: connect]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+at org.testng.Assert.fail(Assert.java:111)
+at com.example.demo.AllTests.testProtectedEndpointWithoutToken(AllTests.java:292)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProtectedEndpointWithoutToken -->
+        <test-method signature="testSwaggerUiEndpointStatusCode()[pri:32, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testSwaggerUiEndpointStatusCode" description="Test Case 32: Verify Swagger UI endpoint returns 200" finished-at="2025-12-01T17:49:02 IST" duration-ms="20" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Server might not be running. Status code test failed: Connection refused: connect]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+at org.testng.Assert.fail(Assert.java:111)
+at com.example.demo.AllTests.testSwaggerUiEndpointStatusCode(AllTests.java:306)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSwaggerUiEndpointStatusCode -->
+        <test-method signature="testInvalidEndpointStatusCode()[pri:33, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testInvalidEndpointStatusCode" description="Test Case 33: Verify invalid endpoint returns 403 or 404" finished-at="2025-12-01T17:49:02 IST" duration-ms="16" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Server might not be running. Status code test failed: Connection refused: connect]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+at org.testng.Assert.fail(Assert.java:111)
+at com.example.demo.AllTests.testInvalidEndpointStatusCode(AllTests.java:320)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEndpointStatusCode -->
+        <test-method signature="testApiDocsEndpointStatusCode()[pri:34, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testApiDocsEndpointStatusCode" description="Test Case 34: Verify API docs endpoint returns 200" finished-at="2025-12-01T17:49:02 IST" duration-ms="15" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Server might not be running. Status code test failed: Connection refused: connect]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+at org.testng.Assert.fail(Assert.java:111)
+at com.example.demo.AllTests.testApiDocsEndpointStatusCode(AllTests.java:334)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testApiDocsEndpointStatusCode -->
+        <test-method signature="testRegisterResponseContent()[pri:35, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testRegisterResponseContent" description="Test Case 35: Verify register response contains success message" finished-at="2025-12-01T17:49:02 IST" duration-ms="17" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Server might not be running. Response test failed: Connection refused: connect]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Server might not be running. Response test failed: Connection refused: connect
+at org.testng.Assert.fail(Assert.java:111)
+at com.example.demo.AllTests.testRegisterResponseContent(AllTests.java:354)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterResponseContent -->
+        <test-method signature="testLoginResponseContainsToken()[pri:36, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testLoginResponseContainsToken" description="Test Case 36: Verify login response contains token" finished-at="2025-12-01T17:49:02 IST" duration-ms="15" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Server might not be running. Response test failed: Connection refused: connect]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Server might not be running. Response test failed: Connection refused: connect
+at org.testng.Assert.fail(Assert.java:111)
+at com.example.demo.AllTests.testLoginResponseContainsToken(AllTests.java:380)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginResponseContainsToken -->
+        <test-method signature="testRegisterRequestBodyStructure()[pri:37, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testRegisterRequestBodyStructure" description="Test Case 37: Verify request body structure for register" finished-at="2025-12-01T17:49:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterRequestBodyStructure -->
+        <test-method signature="testLoginRequestBodyStructure()[pri:38, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testLoginRequestBodyStructure" description="Test Case 38: Verify request body structure for login" finished-at="2025-12-01T17:49:02 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginRequestBodyStructure -->
+        <test-method signature="testResponseContentType()[pri:39, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testResponseContentType" description="Test Case 39: Verify response content type is JSON" finished-at="2025-12-01T17:49:02 IST" duration-ms="19" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Server might not be running. Response test failed: Connection refused: connect]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Server might not be running. Response test failed: Connection refused: connect
+at org.testng.Assert.fail(Assert.java:111)
+at com.example.demo.AllTests.testResponseContentType(AllTests.java:422)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testResponseContentType -->
+        <test-method signature="testProtectedEndpointRequiresAuth()[pri:40, instance:com.example.demo.AllTests@3857f613]" started-at="2025-12-01T17:49:02 IST" name="testProtectedEndpointRequiresAuth" description="Test Case 40: Verify protected endpoint requires Authorization header" finished-at="2025-12-01T17:49:02 IST" duration-ms="12" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Server might not be running. Response test failed: Connection refused: connect]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Server might not be running. Response test failed: Connection refused: connect
+at org.testng.Assert.fail(Assert.java:111)
+at com.example.demo.AllTests.testProtectedEndpointRequiresAuth(AllTests.java:446)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProtectedEndpointRequiresAuth -->
+      </class> <!-- com.example.demo.AllTests -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

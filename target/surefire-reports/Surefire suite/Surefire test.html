@@ -1,0 +1,709 @@
+<html>
+<head>
+<title>TestNG:  Surefire test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Surefire test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>29/11/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Dec 01 17:48:59 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>3 seconds (3129 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.example.demo.AllTests.testMainApplicationJavaFileExists()'><b>testMainApplicationJavaFileExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 20: Check if DynamicCouponGeneratorApplication.java file exists</td>
+<td><div><pre>java.lang.AssertionError: DynamicCouponGeneratorApplication.java file should exist expected [true] but found [false]
+	at com.example.demo.AllTests.testMainApplicationJavaFileExists(AllTests.java:181)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace157971930", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace157971930'><pre>java.lang.AssertionError: DynamicCouponGeneratorApplication.java file should exist expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.example.demo.AllTests.testMainApplicationJavaFileExists(AllTests.java:181)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testInvalidEndpointStatusCode()'><b>testInvalidEndpointStatusCode</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 33: Verify invalid endpoint returns 403 or 404</td>
+<td><div><pre>java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+	at com.example.demo.AllTests.testInvalidEndpointStatusCode(AllTests.java:320)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace626941486", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace626941486'><pre>java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.example.demo.AllTests.testInvalidEndpointStatusCode(AllTests.java:320)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testLoginEndpointStatusCode()'><b>testLoginEndpointStatusCode</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 30: Verify login endpoint returns 200 OK</td>
+<td><div><pre>java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+	at com.example.demo.AllTests.testLoginEndpointStatusCode(AllTests.java:278)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace665419272", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace665419272'><pre>java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.example.demo.AllTests.testLoginEndpointStatusCode(AllTests.java:278)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testRegisterResponseContent()'><b>testRegisterResponseContent</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 35: Verify register response contains success message</td>
+<td><div><pre>java.lang.AssertionError: Server might not be running. Response test failed: Connection refused: connect
+	at com.example.demo.AllTests.testRegisterResponseContent(AllTests.java:354)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1373220972", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1373220972'><pre>java.lang.AssertionError: Server might not be running. Response test failed: Connection refused: connect
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.example.demo.AllTests.testRegisterResponseContent(AllTests.java:354)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testLoginResponseContainsToken()'><b>testLoginResponseContainsToken</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 36: Verify login response contains token</td>
+<td><div><pre>java.lang.AssertionError: Server might not be running. Response test failed: Connection refused: connect
+	at com.example.demo.AllTests.testLoginResponseContainsToken(AllTests.java:380)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1605783571", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1605783571'><pre>java.lang.AssertionError: Server might not be running. Response test failed: Connection refused: connect
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.example.demo.AllTests.testLoginResponseContainsToken(AllTests.java:380)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testSwaggerUiEndpointStatusCode()'><b>testSwaggerUiEndpointStatusCode</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 32: Verify Swagger UI endpoint returns 200</td>
+<td><div><pre>java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+	at com.example.demo.AllTests.testSwaggerUiEndpointStatusCode(AllTests.java:306)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1014508942", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1014508942'><pre>java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.example.demo.AllTests.testSwaggerUiEndpointStatusCode(AllTests.java:306)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testApiDocsEndpointStatusCode()'><b>testApiDocsEndpointStatusCode</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 34: Verify API docs endpoint returns 200</td>
+<td><div><pre>java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+	at com.example.demo.AllTests.testApiDocsEndpointStatusCode(AllTests.java:334)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1011276990", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1011276990'><pre>java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.example.demo.AllTests.testApiDocsEndpointStatusCode(AllTests.java:334)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testResponseContentType()'><b>testResponseContentType</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 39: Verify response content type is JSON</td>
+<td><div><pre>java.lang.AssertionError: Server might not be running. Response test failed: Connection refused: connect
+	at com.example.demo.AllTests.testResponseContentType(AllTests.java:422)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace783882192", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace783882192'><pre>java.lang.AssertionError: Server might not be running. Response test failed: Connection refused: connect
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.example.demo.AllTests.testResponseContentType(AllTests.java:422)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testProtectedEndpointRequiresAuth()'><b>testProtectedEndpointRequiresAuth</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 40: Verify protected endpoint requires Authorization header</td>
+<td><div><pre>java.lang.AssertionError: Server might not be running. Response test failed: Connection refused: connect
+	at com.example.demo.AllTests.testProtectedEndpointRequiresAuth(AllTests.java:446)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1783146483", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1783146483'><pre>java.lang.AssertionError: Server might not be running. Response test failed: Connection refused: connect
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.example.demo.AllTests.testProtectedEndpointRequiresAuth(AllTests.java:446)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testRegisterEndpointStatusCode()'><b>testRegisterEndpointStatusCode</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 29: Verify register endpoint returns 200 OK</td>
+<td><div><pre>java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+	at com.example.demo.AllTests.testRegisterEndpointStatusCode(AllTests.java:255)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace95964948", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace95964948'><pre>java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.example.demo.AllTests.testRegisterEndpointStatusCode(AllTests.java:255)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testProtectedEndpointWithoutToken()'><b>testProtectedEndpointWithoutToken</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 31: Verify protected endpoint returns 403 without token</td>
+<td><div><pre>java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+	at com.example.demo.AllTests.testProtectedEndpointWithoutToken(AllTests.java:292)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace80903581", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace80903581'><pre>java.lang.AssertionError: Server might not be running. Status code test failed: Connection refused: connect
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.example.demo.AllTests.testProtectedEndpointWithoutToken(AllTests.java:292)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.example.demo.AllTests.testGenerateCouponEndpointUrl()'><b>testGenerateCouponEndpointUrl</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 26: Verify generate coupon endpoint URL pattern</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testConfigPackageFolderExists()'><b>testConfigPackageFolderExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 8: Check if config package folder exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testModelPackageFolderExists()'><b>testModelPackageFolderExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 4: Check if model package folder exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testSrcTestJavaFolderExists()'><b>testSrcTestJavaFolderExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 3: Check if src/test/java folder exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testUseCouponEndpointUrl()'><b>testUseCouponEndpointUrl</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 28: Verify use coupon endpoint URL pattern</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testRegisterEndpointUrl()'><b>testRegisterEndpointUrl</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 21: Verify register endpoint URL</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testCouponRuleJavaFileExists()'><b>testCouponRuleJavaFileExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 14: Check if CouponRule.java file exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testControllerPackageFolderExists()'><b>testControllerPackageFolderExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 5: Check if controller package folder exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testAddRuleEndpointUrl()'><b>testAddRuleEndpointUrl</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 24: Verify add rule endpoint URL</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testDeleteRuleEndpointUrl()'><b>testDeleteRuleEndpointUrl</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 25: Verify delete rule endpoint URL pattern</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testCouponControllerJavaFileExists()'><b>testCouponControllerJavaFileExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 17: Check if CouponController.java file exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testListRulesEndpointUrl()'><b>testListRulesEndpointUrl</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 23: Verify list rules endpoint URL</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testPomXmlFileExists()'><b>testPomXmlFileExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 11: Check if pom.xml file exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testSrcMainJavaFolderExists()'><b>testSrcMainJavaFolderExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 1: Check if src/main/java folder exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testRepositoryPackageFolderExists()'><b>testRepositoryPackageFolderExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 7: Check if repository package folder exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testUtilPackageFolderExists()'><b>testUtilPackageFolderExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 9: Check if util package folder exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testUserJavaFileExists()'><b>testUserJavaFileExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 13: Check if User.java file exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testSrcMainResourcesFolderExists()'><b>testSrcMainResourcesFolderExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 2: Check if src/main/resources folder exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testApplicationPropertiesFileExists()'><b>testApplicationPropertiesFileExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 12: Check if application.properties file exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testCouponRuleControllerJavaFileExists()'><b>testCouponRuleControllerJavaFileExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 18: Check if CouponRuleController.java file exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testRegisterRequestBodyStructure()'><b>testRegisterRequestBodyStructure</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 37: Verify request body structure for register</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testLoginEndpointUrl()'><b>testLoginEndpointUrl</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 22: Verify login endpoint URL</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testAuthControllerJavaFileExists()'><b>testAuthControllerJavaFileExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 16: Check if AuthController.java file exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testServicePackageFolderExists()'><b>testServicePackageFolderExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 6: Check if service package folder exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testJwtUtilJavaFileExists()'><b>testJwtUtilJavaFileExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 19: Check if JwtUtil.java file exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testGetUserCouponsEndpointUrl()'><b>testGetUserCouponsEndpointUrl</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 27: Verify get user coupons endpoint URL</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testDtoPackageFolderExists()'><b>testDtoPackageFolderExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 10: Check if dto package folder exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testCouponJavaFileExists()'><b>testCouponJavaFileExists</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 15: Check if Coupon.java file exists</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+<tr>
+<td title='com.example.demo.AllTests.testLoginRequestBodyStructure()'><b>testLoginRequestBodyStructure</b><br>Test class: com.example.demo.AllTests<br>Test method: Test Case 38: Verify request body structure for login</td>
+<td></td>
+<td>0</td>
+<td>com.example.demo.AllTests@3857f613</td></tr>
+</table><p>
+</body>
+</html>
